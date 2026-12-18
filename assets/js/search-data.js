@@ -37,48 +37,26 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-polarisation-as-dimensionality-collapse",
+        },{id: "post-tim",
         
-          title: "Polarisation as Dimensionality Collapse",
+          title: "Tim",
         
-        description: "Polarisation is what happens when high-dimensional people get compressed into low-dimensional categories and then judged as if the category were the person.",
+        description: "I wonder whether we occasionally forget how nice it is to simply be happy for someone.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2026/dimensionality_collapse/";
+            window.location.href = "/blog/2026/tim/";
           
         },
-      },{id: "post-why-you-39-re-incredibly-right-in-being-wrong",
+      },{id: "post-dutch-traffic-lights",
         
-          title: "Why you&#39;re incredibly right in being wrong",
+          title: "Dutch traffic lights",
         
-        description: "Where rationality starts to break down.",
+        description: "For all I know, I&#39;ve been pressing the same useless button for twenty-something years.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2025/correctness_vs_coherence/";
-          
-        },
-      },{id: "post-expertise-is-not-optional",
-        
-          title: "Expertise Is Not Optional",
-        
-        description: "When power is high and expertise is low, learning by doing stops being learning. It becomes gambling.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2025/expertise/";
-          
-        },
-      },{id: "post-oscillatory-state-space-models-as-neurons",
-        
-          title: "Oscillatory state-space models as neurons",
-        
-        description: "Fascinated by the neurobiological readings on how the brain builds a model of the world.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2025/linoss/";
+            window.location.href = "/blog/2026/dutch-traffic-lights/";
           
         },
       },{id: "news-our-paper-sonic-spectral-oriented-neural-invariant-convolutions-has-been-accepted-at-iclr-2026-preprint-on-arxiv",
